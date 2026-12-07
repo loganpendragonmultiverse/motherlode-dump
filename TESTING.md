@@ -7,3 +7,7 @@ python -m unittest discover -s modules/geography -p 'test_*.py' -v
 ```
 
 The tests check geometry at the antimeridian, tile membership and boundaries, package verification and tamper rejection, road metadata, and a retention estimate that does not delete files. They do not contact a map provider or depend on the original game server.
+
+## Browser Island
+
+From `modules/browser-island`, run `npm test` with Node 18 or newer. Run `npm install --ignore-scripts` then `node tools/three-test.mjs` for optional adapters. Serve the demo with `python3 -m http.server 8000` and open the local URL.

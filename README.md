@@ -9,6 +9,7 @@ I'm putting those parts in one repo so you can grab what you need without settin
 | Module | What it does | Where to start |
 | --- | --- | --- |
 | Geography tools | Build and verify offline map-cell packages, normalize geometry and road metadata, and see what a storage cleanup would reclaim without deleting files. | [Geography setup and examples](modules/geography/README.md) |
+| Browser Island | Generate an island from a seed and try walking, swimming, and flying across it. Reuse the movement, terrain, and collision helpers separately. | [Browser Island demo](modules/browser-island/README.md) |
 
 This is a series of code releases. It isn't the old Windows build or a download of its map data. The examples use synthetic fixtures, and nothing requires access to the original VPS.
 

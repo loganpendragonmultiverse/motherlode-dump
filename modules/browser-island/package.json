@@ -1,0 +1,1 @@
+{"name":"motherlode-browser-island","private":true,"type":"module","scripts":{"test":"node tools/player-test.mjs && node tools/flight-test.mjs && node tools/island-test.mjs"},"optionalDependencies":{"three":"0.169.0"}}
