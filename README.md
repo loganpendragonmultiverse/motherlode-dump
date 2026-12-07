@@ -1,8 +1,8 @@
 # Motherlode Dump
 
-I decided to retire Motherlode for now. I don't have the time or the server space for the scale of the world I wanted to build, but I learned a lot making it. It might come back in another form later. In the meantime, I'd rather share the useful parts than leave them tied to one unfinished game.
+I started Motherlode because I wanted to build a world you could explore on foot, underwater, and eventually off the planet. I don't have the time or the server space to finish it the way I wanted. So I pulled out the parts I'd actually use again and put them here.
 
-I'm putting those parts in one repo so you can grab what you need without setting up the whole project.
+You can download everything or just take the piece you're after. If you want to see something running first, start with Browser Island. Unzip it, open that module's folder, run `python3 -m http.server 8000`, and open `http://localhost:8000`.
 
 ## Released modules
 
@@ -15,8 +15,10 @@ I'm putting those parts in one repo so you can grab what you need without settin
 | Geography import and frame stats | Import CityGML surfaces, check independently supplied region packages, and summarize frame-time captures from CSV files. | [Import tools](modules/geo-import/README.md) |
 | Road distance and travel time | Estimate great-circle distance and travel time without an engine or map data. | [Road scale utility](modules/infrastructure/README.md) |
 | Planet integration | Sample seeded terrain by direction and convert between equatorial and galactic coordinates. Uses the native tools headers. | [Planet integration](modules/planet-integration/README.md) |
+| Browser visual tools | Frame a shot, time rendering passes, or bake a texture in Three.js. | [Browser visual tools](modules/browser-visual-tools/README.md) |
+| Blender street kit | Make an editable bench, planter, and street lamp and export them as a GLB. | [Blender street kit](modules/blender-street-kit/README.md) |
 
-This is a series of code releases. It isn't the old Windows build or a download of its map data. The examples use synthetic fixtures, and nothing requires access to the original VPS.
+The original Windows game and its map packs aren't included. The examples use made-up data and don't need my server. Each folder tells you what to install. Most are Python, browser JavaScript, or C++; the street kit needs Blender 4.x.
 
 - [Changelog](CHANGELOG.md)
 - [Development](DEVELOPMENT.md)
