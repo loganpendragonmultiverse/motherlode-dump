@@ -1,2 +1,18 @@
-# motherlode-dump
-Reusable tools and demos extracted from the Motherlode world prototype.
+# Motherlode Dump
+
+I decided to retire Motherlode for now. I don't have the time or the server space for the scale of the world I wanted to build, but I learned a lot making it. It might come back in another form later. In the meantime, I'd rather share the useful parts than leave them tied to one unfinished game.
+
+I'm putting those parts in one repo so you can grab what you need without setting up the whole project.
+
+## Released modules
+
+| Module | What it does | Where to start |
+| --- | --- | --- |
+| Geography tools | Build and verify offline map-cell packages, normalize geometry and road metadata, and see what a storage cleanup would reclaim without deleting files. | [Geography setup and examples](modules/geography/README.md) |
+
+This is a series of code releases. It isn't the old Windows build or a download of its map data. The examples use synthetic fixtures, and nothing requires access to the original VPS.
+
+- [Changelog](CHANGELOG.md)
+- [Development](DEVELOPMENT.md)
+- [Testing](TESTING.md)
+- [License and notices](LICENSE)
