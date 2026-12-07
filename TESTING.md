@@ -15,3 +15,7 @@ From `modules/browser-island`, run `npm test` with Node 18 or newer. Run `npm in
 ## Underwater
 
 Use Node 22. In `modules/underwater`, run `npm ci` and `npm test`. Run `npm run demo` for a deterministic seabed sample, and `npx --no-install vite build` to build the habitat inspector and worker.
+
+## Native Tools
+
+In `modules/native-tools`, run `./test.sh` with a C++17 compiler and Python 3. The tests run without Unreal. If the system temporary directory disallows execution, pass an executable scratch directory in `TMPDIR`.
