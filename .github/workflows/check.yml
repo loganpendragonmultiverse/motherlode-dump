@@ -16,3 +16,17 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m unittest discover -s modules/geography -p 'test_*.py' -v
+  browser-island:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: modules/browser-island
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - run: npm install --ignore-scripts && node tools/three-test.mjs
