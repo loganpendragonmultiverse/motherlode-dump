@@ -10,6 +10,7 @@ I'm putting those parts in one repo so you can grab what you need without settin
 | --- | --- | --- |
 | Geography tools | Build and verify offline map-cell packages, normalize geometry and road metadata, and see what a storage cleanup would reclaim without deleting files. | [Geography setup and examples](modules/geography/README.md) |
 | Browser Island | Generate an island from a seed and try walking, swimming, and flying across it. Reuse the movement, terrain, and collision helpers separately. | [Browser Island demo](modules/browser-island/README.md) |
+| Underwater | Generate habitats with a background worker. Inspect the resulting geometry or reuse the animal motion, field notes and world math. | [Underwater inspector](modules/underwater/README.md) |
 
 This is a series of code releases. It isn't the old Windows build or a download of its map data. The examples use synthetic fixtures, and nothing requires access to the original VPS.
 

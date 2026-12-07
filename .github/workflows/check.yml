@@ -30,3 +30,18 @@ jobs:
           node-version: '22'
       - run: npm test
       - run: npm install --ignore-scripts && node tools/three-test.mjs
+  underwater:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: modules/underwater
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: npm run demo && npx --no-install vite build

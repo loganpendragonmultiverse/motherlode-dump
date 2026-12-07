@@ -11,3 +11,7 @@ The tests check geometry at the antimeridian, tile membership and boundaries, pa
 ## Browser Island
 
 From `modules/browser-island`, run `npm test` with Node 18 or newer. Run `npm install --ignore-scripts` then `node tools/three-test.mjs` for optional adapters. Serve the demo with `python3 -m http.server 8000` and open the local URL.
+
+## Underwater
+
+Use Node 22. In `modules/underwater`, run `npm ci` and `npm test`. Run `npm run demo` for a deterministic seabed sample, and `npx --no-install vite build` to build the habitat inspector and worker.

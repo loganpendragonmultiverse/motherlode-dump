@@ -1,10 +1,20 @@
 # Changelog
 
-## v0.2.0 — Browser Island
+## v0.3.0 — 2026-12-07
+
+### Underwater Habitats
+
+This one is the underwater system. The worker builds the reef off the main browser thread, and the animal motion code checks the floor and obstacles. I included a small habitat inspector, a seeded command-line example, and the original worker and animal simulations. The inspector is for seeing the generated geometry, not a port of the full game.
+
+## v0.2.0 — 2026-12-07
+
+### Browser Island
 
 I pulled the island sampler, explorer movement, flight, and collision helpers out of the old browser prototype. The small top-down demo runs from a static server without downloading maps or models. Optional Three.js adapters build terrain tiles and strips. The movement tests and upstream notices are included.
 
-## v0.1.0 — Geography Tools
+## v0.1.0 — 2026-12-07
+
+### Geography Tools
 
 The first Motherlode Dump release pulls out the geography code I used to build and check map cells. It includes:
 
