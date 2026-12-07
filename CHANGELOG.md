@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1.0 — 2026-12-07
+
+### Import and Integration Tools
+
+One more pass through the native project turned up some smaller tools worth keeping: a CityGML surface importer, a region-package verifier, a CSV frame-time summary, and a helper for road distance and travel time. This release also adds continuous seeded terrain sampling and equatorial/galactic coordinate conversion. The planet integration download includes its native-tools dependency. All examples use synthetic data.
+
 ## v1.0.0 — 2026-12-07
 
 ### Native Tools

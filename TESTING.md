@@ -19,3 +19,7 @@ Use Node 22. In `modules/underwater`, run `npm ci` and `npm test`. Run `npm run 
 ## Native Tools
 
 In `modules/native-tools`, run `./test.sh` with a C++17 compiler and Python 3. The tests run without Unreal. If the system temporary directory disallows execution, pass an executable scratch directory in `TMPDIR`.
+
+## Import and Integration Tools
+
+From `modules/geo-import`, run `python -m pip install -r requirements-citygml.txt` in a Python 3.11 virtual environment and then `python -m unittest -v`. The road and planet C++17 commands are in their module READMEs and in the GitHub workflow. Planet integration uses the sibling native-tools headers.

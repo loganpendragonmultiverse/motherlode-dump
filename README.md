@@ -12,6 +12,9 @@ I'm putting those parts in one repo so you can grab what you need without settin
 | Browser Island | Generate an island from a seed and try walking, swimming, and flying across it. Reuse the movement, terrain, and collision helpers separately. | [Browser Island demo](modules/browser-island/README.md) |
 | Underwater | Generate habitats with a background worker. Inspect the resulting geometry or reuse the animal motion, field notes and world math. | [Underwater inspector](modules/underwater/README.md) |
 | Native tools | Convert planetary coordinates, sample terrain, generate star systems, and expand or export glTF instance placements without Unreal. | [Native tools and examples](modules/native-tools/README.md) |
+| Geography import and frame stats | Import CityGML surfaces, check independently supplied region packages, and summarize frame-time captures from CSV files. | [Import tools](modules/geo-import/README.md) |
+| Road distance and travel time | Estimate great-circle distance and travel time without an engine or map data. | [Road scale utility](modules/infrastructure/README.md) |
+| Planet integration | Sample seeded terrain by direction and convert between equatorial and galactic coordinates. Uses the native tools headers. | [Planet integration](modules/planet-integration/README.md) |
 
 This is a series of code releases. It isn't the old Windows build or a download of its map data. The examples use synthetic fixtures, and nothing requires access to the original VPS.
 
