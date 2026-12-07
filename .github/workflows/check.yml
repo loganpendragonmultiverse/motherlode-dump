@@ -79,3 +79,15 @@ jobs:
         run: |
           c++ -std=c++17 -O2 -fwrapv -I../native-tools/Source/Motherlode/Simulation Tests/integration_core_test.cpp -o "$RUNNER_TEMP/planet-test"
           "$RUNNER_TEMP/planet-test"
+  visual-and-street-kit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - working-directory: modules/browser-visual-tools
+        run: npm install --ignore-scripts && npm test
+      - run: python3 -m py_compile modules/blender-street-kit/build-street-kit.py

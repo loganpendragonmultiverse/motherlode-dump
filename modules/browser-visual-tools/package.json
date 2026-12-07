@@ -1,0 +1,1 @@
+{"name":"motherlode-browser-visual-tools","private":true,"type":"module","license":"MIT","scripts":{"test":"node smoke.mjs"},"dependencies":{"three":"0.169.0"}}

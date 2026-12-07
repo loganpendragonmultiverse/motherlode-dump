@@ -1,37 +1,37 @@
 # Changelog
 
+## v1.2.0 — 2026-12-07
+
+### Browser and Blender tools
+
+I found two more pieces in the old browser project. One is the camera, rendering timer, and texture code. The other is a Blender script that builds a bench, a planter, and a street lamp. The Blender script saves an editable scene, a GLB, and the mesh data I used in the browser. You don't need the old maps or models to run it.
+
 ## v1.1.0 — 2026-12-07
 
-### Import and Integration Tools
+### Import and integration tools
 
-One more pass through the native project turned up some smaller tools worth keeping: a CityGML surface importer, a region-package verifier, a CSV frame-time summary, and a helper for road distance and travel time. This release also adds continuous seeded terrain sampling and equatorial/galactic coordinate conversion. The planet integration download includes its native-tools dependency. All examples use synthetic data.
+I saved the tools I used to bring building and bridge surfaces in from CityGML, check region packages, and read frame-time captures. This also gives you the short road-distance and travel-time helpers. If you're doing planet work, there's a seeded terrain sampler and a way to switch between equatorial and galactic coordinates.
 
 ## v1.0.0 — 2026-12-07
 
-### Native Tools
+### Native tools
 
-I pulled the parts of the native build that run without Unreal into this release: planetary coordinate conversion, procedural terrain and height sampling, repeatable star systems, and the GLB tool for expanding instances or exporting a mesh library and placements. The module includes the original regression tests and the MIT notices for the upstream adapters it uses. The full download includes the geography, browser island, and underwater releases too.
+I wanted to be able to check a point on a planet without booting the whole game. The coordinate, terrain, and star-system code runs on its own in C++. I also kept the Python tool I used to turn GLB instances into individual objects or export the mesh and placement data separately.
 
 ## v0.3.0 — 2026-12-07
 
-### Underwater Habitats
+### Underwater habitats
 
-This one is the underwater system. The worker builds the reef off the main browser thread, and the animal motion code checks the floor and obstacles. I included a small habitat inspector, a seeded command-line example, and the original worker and animal simulations. The inspector is for seeing the generated geometry, not a port of the full game.
+The reef used to be one of the heavier things to build. The worker does that work in the background, and the motion code steers animals around the bottom and obstacles. The little inspector lets you pick a habitat and look at what came back. There's a smaller seeded example if you don't want to build a whole reef.
 
 ## v0.2.0 — 2026-12-07
 
 ### Browser Island
 
-I pulled the island sampler, explorer movement, flight, and collision helpers out of the old browser prototype. The small top-down demo runs from a static server without downloading maps or models. Optional Three.js adapters build terrain tiles and strips. The movement tests and upstream notices are included.
+Pick a seed and try walking into the water, swimming, and flying back to land. The little island runs without a map download. I kept the movement, flight, and collision helpers separate so you can lift them out, and the Three.js terrain adapters are optional.
 
 ## v0.1.0 — 2026-12-07
 
-### Geography Tools
+### Geography tools
 
-The first Motherlode Dump release pulls out the geography code I used to build and check map cells. It includes:
-
-- Geometry normalization and tile membership, including wraparound at the antimeridian.
-- Road and building metadata helpers.
-- Offline package creation and verification using content hashes.
-- Read-only storage pressure planning that accounts for files shared between packages.
-- Small synthetic fixtures and tests. No real-world map packs or server configuration are included.
+This is the code I used to turn map features into cells the game could load. It handles shapes that cross the date line, cleans up road and building data, and checks the files in a finished package. There's also a read-only estimate of how much space you can actually free when packages share files.

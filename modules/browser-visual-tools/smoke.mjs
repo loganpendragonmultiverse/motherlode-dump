@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {CinematicCamera} from './src/camera/CinematicCamera.js';
+import {GpuProfiler} from './src/core/GpuProfiler.js';
+import {makeRT,PingPong,FullScreenPass} from './src/gfx/FullScreenPass.js';
+import {bakeProceduralTextures} from './src/gfx/ProceduralTextures.js';
+import {NOISE_GLSL} from './src/gfx/NoiseGLSL.js';
+import {readCitySave,purchaseCar,vehicleById} from './src/geo/VehicleCatalog.js';
+assert.equal(new CinematicCamera(16/9).camera.aspect,16/9);
+const profiler=new GpuProfiler({getContext:()=>({getExtension:()=>null})});profiler.enabled=true;profiler.begin('demo');profiler.end('demo');assert(profiler.cpuFallback);assert(profiler.zones.get('demo').cpuMs>=0);
+const target=makeRT(0,2);assert.equal(target.width,1);assert.equal(target.height,2);target.dispose();
+const pair=new PingPong(1,1);const prev=pair.read;pair.swap();assert.equal(pair.write,prev);pair.dispose();
+assert.equal(typeof FullScreenPass,'function');assert.equal(typeof bakeProceduralTextures,'function');assert(NOISE_GLSL.length>50);
+const save=readCitySave('invalid');assert(purchaseCar(save,'compact'));assert(!purchaseCar(save,'compact'));assert.equal(save.credits,1000-vehicleById('compact').price);
+console.log('Camera, profiler fallback, render targets, shader imports and synthetic catalog passed.');
