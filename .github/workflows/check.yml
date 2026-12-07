@@ -58,3 +58,24 @@ jobs:
         with:
           python-version: '3.11'
       - run: TMPDIR="$RUNNER_TEMP" ./test.sh
+  import-and-integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - working-directory: modules/geo-import
+        run: |
+          python -m pip install -r requirements-citygml.txt
+          python -m unittest -v
+      - working-directory: modules/infrastructure
+        run: |
+          c++ -std=c++17 geographic_scale_test.cpp -o "$RUNNER_TEMP/geographic_scale_test"
+          "$RUNNER_TEMP/geographic_scale_test"
+      - working-directory: modules/planet-integration
+        run: |
+          c++ -std=c++17 -O2 -fwrapv -I../native-tools/Source/Motherlode/Simulation Tests/integration_core_test.cpp -o "$RUNNER_TEMP/planet-test"
+          "$RUNNER_TEMP/planet-test"
