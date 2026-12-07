@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.0 — 2026-12-07
+
+### Native Tools
+
+I pulled the parts of the native build that run without Unreal into this release: planetary coordinate conversion, procedural terrain and height sampling, repeatable star systems, and the GLB tool for expanding instances or exporting a mesh library and placements. The module includes the original regression tests and the MIT notices for the upstream adapters it uses. The full download includes the geography, browser island, and underwater releases too.
+
 ## v0.3.0 — 2026-12-07
 
 ### Underwater Habitats

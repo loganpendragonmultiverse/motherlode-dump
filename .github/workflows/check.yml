@@ -45,3 +45,16 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm test
       - run: npm run demo && npx --no-install vite build
+  native-tools:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: modules/native-tools
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: TMPDIR="$RUNNER_TEMP" ./test.sh
