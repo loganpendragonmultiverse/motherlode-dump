@@ -27,3 +27,7 @@ From `modules/geo-import`, run `python -m pip install -r requirements-citygml.tx
 ## Browser and Blender tools
 
 Run `npm install --ignore-scripts && npm test` from `modules/browser-visual-tools`. This is a Node smoke test, not a measurement of live GPU timings or WebGL shader compilation. For the street kit, use Blender 4.x and a new output directory, as shown in its README. A Blender 4.4.3 headless test checked the editable scene, GLB and browser geometry exports.
+
+## Document the archived world and reusable modules
+
+The original world is archived. See [Choosing a module](MODULES.md) for separate entry points, prerequisites and reproducibility checks.
