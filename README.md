@@ -24,3 +24,7 @@ The original Windows game and its map packs aren't included. The examples use ma
 - [Development](DEVELOPMENT.md)
 - [Testing](TESTING.md)
 - [License and notices](LICENSE)
+
+## Document the archived world and reusable modules
+
+The original world is archived. See [Choosing a module](MODULES.md) for separate entry points, prerequisites and reproducibility checks.

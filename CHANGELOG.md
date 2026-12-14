@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased · December 14, 2026
+
+- Document the archived world and reusable modules.
+
 ## v1.2.0 — 2026-12-07
 
 ### Browser and Blender tools
