@@ -21,3 +21,21 @@ updates:
       - minor
       - patch
   open-pull-requests-limit: 5
+- package-ecosystem: npm
+  directories:
+    - /modules/browser-island
+    - /modules/browser-visual-tools
+    - /modules/underwater
+  schedule:
+    interval: weekly
+    day: wednesday
+    time: '12:15'
+    timezone: Etc/UTC
+  groups:
+    rendering:
+      patterns: ['three', '@types/three']
+      update-types: [minor, patch]
+    build-tools:
+      patterns: ['vite', '@vitejs/*']
+      update-types: [minor, patch]
+  open-pull-requests-limit: 5
