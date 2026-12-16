@@ -1,8 +1,8 @@
 # Changelog
 
-## Unreleased · December 14, 2026
+## 1.2.1 - 2026-12-16
 
-- Document the archived world and reusable modules.
+- Update the underwater module to Three.js 0.187.0 and Vite 8.4.2. Refresh the module downloads and document the archived world.
 
 ## v1.2.0 — 2026-12-07
 

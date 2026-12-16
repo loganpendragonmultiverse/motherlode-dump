@@ -1,0 +1,37 @@
+name: Release module archives
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  archives:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Package tracked files and verify checksums
+        run: |
+          set -eu
+          mkdir dist
+          archive() {
+            name="motherlode-$1-$GITHUB_REF_NAME"
+            shift
+            git archive --format=zip --prefix="$name/" --output="dist/$name.zip" "$GITHUB_SHA" "$@"
+            unzip -tq "dist/$name.zip"
+          }
+          archive dump
+          for path in modules/*; do
+            if [ -d "$path" ]; then
+              archive "${path##*/}" "$path" LICENSE README.md MODULES.md
+            fi
+          done
+          cd dist
+          sha256sum *.zip > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: release-artifacts
+          path: dist/
+          if-no-files-found: error

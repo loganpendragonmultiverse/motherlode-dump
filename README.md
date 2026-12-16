@@ -28,3 +28,7 @@ The original Windows game and its map packs aren't included. The examples use ma
 ## Document the archived world and reusable modules
 
 The original world is archived. See [Choosing a module](MODULES.md) for separate entry points, prerequisites and reproducibility checks.
+
+## Release 1.2.1
+
+Update the underwater module to Three.js 0.187.0 and Vite 8.4.2. Refresh the module downloads and document the archived world.
