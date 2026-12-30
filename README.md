@@ -4,6 +4,19 @@ I started Motherlode because I wanted to build a world you could explore on foot
 
 You can download everything or just take the piece you're after. If you want to see something running first, start with Browser Island. Unzip it, open that module's folder, run `python3 -m http.server 8000`, and open `http://localhost:8000`.
 
+## Pick one tool or build a tiny map
+
+From a Git checkout, `python3 pick_module.py` lists all nine modules. Run `python3 pick_module.py planet-integration --output planet.zip` to take that module with the native headers, notices and START.md. Archives use tracked HEAD files only. External runtimes and packages are listed separately.
+
+To explore a synthetic island offline, use Python 3.10+ from the repository root.
+
+```sh
+python3 modules/geography/sample_island.py --side 1000 --spacing 4
+python3 modules/geography/sample_island.py --small --output island
+```
+
+The first command estimates a square region in metres, raw RGB storage and approximate working memory. It excludes file-system overhead and cell data. The second imports a trail and hut, verifies their world cells, builds 100 terrain rows and draws both features in `island/index.html`. Open that file directly and toggle the layer. Add `--resume` with the same settings to recover after an interruption during terrain generation. Use only your own private output directory and one writer. A changed row or cell fails verification. The synthetic coast and local projection near the equator are illustrative. The preview is limited to 1024 rows.
+
 ## Released modules
 
 | Module | What it does | Where to start |

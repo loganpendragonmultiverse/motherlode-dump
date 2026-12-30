@@ -1,5 +1,7 @@
 # Testing
 
+The geography suite includes island recovery and corrupted-row rejection. In a checkout run `python3 pick_module.py planet-integration --output test-planet.zip`, then check the archive contains native-tools, the planet module, START.md and notices but no unrelated modules.
+
 For the geography release, use Python 3.10 or newer. The test suite is local and uses synthetic fixtures:
 
 ```sh
