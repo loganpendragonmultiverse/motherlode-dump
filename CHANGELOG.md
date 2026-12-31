@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.0 — 2026-12-30
+
+### Choose a module or make a small offline map
+
+- List nine standalone tools and export the selected module from a Git checkout with its repository dependencies and notices.
+- Estimate resources for a region, generate an island and inspect the trail and hut in a local browser without a server.
+- Resume an interrupted terrain build after verifying the saved cells and rows. The small preset uses 100 rows. Preview size is limited to 1024 rows.
+
+The planet-integration download also includes the required native-tools headers. Use Python 3.10 or newer for the island walkthrough.
+
 ## 1.2.1 - 2026-12-16
 
 - Update the underwater module to Three.js 0.187.0 and Vite 8.4.2. Refresh the module downloads and document the archived world.
