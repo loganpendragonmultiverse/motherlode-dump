@@ -42,6 +42,6 @@ The original Windows game and its map packs aren't included. The examples use ma
 
 The original world is archived. See [Choosing a module](MODULES.md) for separate entry points, prerequisites and reproducibility checks.
 
-## Release 1.2.1
+## Release 1.3.0
 
-Update the underwater module to Three.js 0.187.0 and Vite 8.4.2. Refresh the module downloads and document the archived world.
+Download the full archive to build the offline island, or choose a module ZIP. Planet integration includes its native headers. To make a custom module bundle with the picker, use a Git checkout.

@@ -24,7 +24,11 @@ jobs:
           archive dump
           for path in modules/*; do
             if [ -d "$path" ]; then
-              archive "${path##*/}" "$path" LICENSE README.md MODULES.md
+              if [ "$path" = modules/planet-integration ]; then
+                archive planet-integration "$path" modules/native-tools LICENSE README.md MODULES.md
+              else
+                archive "${path##*/}" "$path" LICENSE README.md MODULES.md
+              fi
             fi
           done
           cd dist
